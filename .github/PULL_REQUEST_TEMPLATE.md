@@ -1,10 +1,10 @@
-Fixes #<issue_number_goes_here>
+Fixes #<issue-number>
 
-> It's a good idea to open an issue first for discussion.
+For substantial changes, discuss the scope in an issue before opening a pull request.
 
 **Description**
 A brief summary of what this PR does and why.
 
 - [ ] Tests pass
 - [ ] README updated if needed
-- [ ] No breaking changes (or described below)
+- [ ] Breaking changes are described below, if applicable

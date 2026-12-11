@@ -4,6 +4,6 @@
 
 Please do not report security vulnerabilities through public GitHub issues.
 
-Instead, report them via GitHub's private [Security Advisories](../../security/advisories/new) feature. Include as much detail as possible: a description of the issue, steps to reproduce, and potential impact.
+If private vulnerability reporting is enabled, use the repository’s [private reporting page](https://github.com/ranajahanzaib/genius-act-stablecoin-attestation-reconciler/security/advisories/new). If it is unavailable, contact the repository owner using the contact information on their [GitHub profile](https://github.com/ranajahanzaib). Include a description of the issue, reproduction steps, and potential impact.
 
-You can expect an acknowledgment within 48 hours and a resolution timeline once the issue is confirmed.
+The maintainers will acknowledge receipt and provide status updates as the report is reviewed. Please allow time for investigation before sharing details publicly.

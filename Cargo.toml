@@ -1,0 +1,9 @@
+[workspace]
+resolver = "3"
+members = ["crates/domain", "crates/reconciliation", "crates/edgar", "apps/api", "crates/cli"]
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+version = "0.1.0"
+repository = "https://github.com/ranajahanzaib/genius-act-stablecoin-attestation-reconciler"

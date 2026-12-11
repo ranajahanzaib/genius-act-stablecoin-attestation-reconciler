@@ -1,0 +1,25 @@
+{
+  "name": "reserveledger",
+  "private": true,
+  "description": "Evidence-first stablecoin reserve reconciliation and regulatory intelligence toolkit",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ranajahanzaib/genius-act-stablecoin-attestation-reconciler.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "pnpm install && cargo fetch",
+    "dev": "pnpm --dir apps/web dev",
+    "build": "pnpm --dir apps/web build",
+    "test": "pnpm --dir apps/web test && cargo test --workspace",
+    "lint": "pnpm --dir apps/web lint",
+    "typecheck": "pnpm --dir apps/web typecheck",
+    "sync": "cargo run -p reserveledger-cli -- sync",
+    "reconcile": "cargo run -p reserveledger-cli -- reconcile",
+    "report": "cargo run -p reserveledger-cli -- report"
+  },
+  "packageManager": "pnpm@10.6.3"
+}

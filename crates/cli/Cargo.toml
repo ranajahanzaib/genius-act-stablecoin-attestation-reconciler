@@ -1,0 +1,10 @@
+[package]
+name = "reserveledger-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+[dependencies]
+reserveledger-domain = { path = "../domain" }
+reserveledger-edgar = { path = "../edgar" }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

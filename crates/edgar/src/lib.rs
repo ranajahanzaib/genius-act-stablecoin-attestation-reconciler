@@ -699,7 +699,11 @@ pub fn store_snapshot(
     let filings = parse_nmfp_archive(bytes)?;
     let mut digest = Sha256::new();
     digest.update(bytes);
-    let sha256 = format!("{:x}", digest.finalize());
+    let sha256 = digest
+        .finalize()
+        .iter()
+        .map(|byte| format!("{byte:02x}"))
+        .collect::<String>();
     let artifact_dir = output_directory.join("sec-nmfp");
     std::fs::create_dir_all(&artifact_dir)?;
     let archive_path = artifact_dir.join(format!("{sha256}.zip"));

@@ -1,0 +1,10 @@
+{
+  "manifest_version": "1",
+  "sources": [
+    {"id":"circle-transparency","publisher":"Circle","url":"https://www.circle.com/transparency","cadence":"monthly assurance; weekly reserve disclosures","retrieval":"not_ingested","scope":"USDC reserve disclosures"},
+    {"id":"tether-transparency","publisher":"Tether","url":"https://tether.to/en/transparency/","cadence":"quarterly reserve reports; circulation typically daily","retrieval":"not_ingested","scope":"Issuer-level data and token-specific values where disclosed; consolidated figures are not attributed to USDT without source evidence"},
+    {"id":"sec-nmfp","publisher":"U.S. Securities and Exchange Commission","url":"https://www.sec.gov/data-research/sec-markets-data/dera-form-n-mfp-data-sets","cadence":"monthly filing dataset","retrieval":"adapter_implemented_not_synced","target":{"fund":"Circle Reserve Fund","series":"S000077205","cik":"0000844779"},"verification":"SEC EDGAR Form N-MFP filing 0001193125-26-451092 identifies Circle Reserve Fund, series S000077205 and registrant CIK 0000844779; filing report date 2026-10-31."},
+    {"id":"ethereum-mainnet","publisher":"Ethereum JSON-RPC provider","url":null,"cadence":"historical block observation","retrieval":"not_configured","chain_id":"1","contracts":{"USDC":"0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48","USDT":"0xdAC17F958D2ee523a2206206994597C13D831ec7"},"credentials":"server-side only"},
+    {"id":"genius-act","publisher":"United States Congress","url":"https://uscode.house.gov/us/usc/t12/chapter56.html","cadence":"versioned legal source","retrieval":"source_verified; rules_not_implemented","scope":"12 U.S.C. Chapter 56"}
+  ]
+}

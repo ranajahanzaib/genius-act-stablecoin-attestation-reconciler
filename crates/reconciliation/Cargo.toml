@@ -1,0 +1,8 @@
+[package]
+name = "reserveledger-reconciliation"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+[dependencies]
+reserveledger-domain = { path = "../domain" }
+serde = { version = "1", features = ["derive"] }
